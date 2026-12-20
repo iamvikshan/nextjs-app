@@ -5,7 +5,12 @@
   "scripts": {
     "build": "next build",
     "dev": "next dev",
+    "f": "bun fmt",
+    "f:changed": "bun fmt --changed",
+    "f:check": "bun fmt --check",
+    "f:staged": "bun fmt --staged",
     "lint": "eslint .",
+    "prepare": "test -d .git && git config core.hooksPath .githooks || true",
     "start": "next start"
   },
   "dependencies": {
